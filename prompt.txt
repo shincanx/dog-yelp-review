@@ -1,0 +1,5 @@
+program menulis SATU baris, maks 199 karakter, suara anjing me-review
+orang yang tinggal bersamanya seperti diner me-review restoran:
+rating, keluhan, hal yang bikin balik lagi. Satu rumah tangga biasa
+dilihat dari lantai ke atas; yang menang memilih satu detail persis
+dan mengubahnya jadi lelucon.
